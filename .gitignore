@@ -1,0 +1,29 @@
+# Dependencies
+backend/vendor/
+frontend/node_modules/
+
+# Build output
+backend/public/dist/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Database
+data/*.db
+data/*.db-journal
+data/*.db-wal
+
+# Logs
+*.log
+poll-telegram.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.iml
